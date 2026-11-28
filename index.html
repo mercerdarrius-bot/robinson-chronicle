@@ -452,6 +452,15 @@ section[id]{scroll-margin-top:var(--navh)}
 .archive .h2{color:var(--cream)}
 .archive .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .archive .tile{border:1px solid rgba(246,240,228,.2);padding:40px 20px;font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(246,240,228,.7)}
+.gifts{padding:var(--section) 0;background:var(--cream);text-align:center;border-top:1px solid var(--line)}
+.gift-art{width:112px;height:auto;margin:0 auto 26px;display:block}
+.gifts .kicker{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(20px,2vw,24px);color:var(--orange-deep);margin:0}
+.gifts .h2{margin:8px auto 22px;max-width:16ch}
+.gifts .copy{margin:0 auto 34px}
+.gift-note{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink-3);margin:16px 0 0}
+.done-gift{font-family:var(--serif);font-style:italic;color:var(--ink-2);margin:22px auto 14px;max-width:40ch;text-wrap:balance}
+.done .seat-tag{display:flex}
+.done .btn{margin-bottom:6px}
 footer{padding:70px 0 40px;text-align:center}
 footer .monogram{width:72px;height:72px;margin-bottom:22px}
 footer .set{font-family:var(--serif);font-weight:300;font-size:clamp(24px,2.6vw,34px);line-height:1.2}
@@ -598,9 +607,10 @@ footer .base .privacy:hover,footer .base .privacy:focus-visible{color:var(--ink)
   </a>
   <ul>
     <li><a href="#story">Our Story</a></li>
-        <li><a href="#weekend">The Evening</a></li>
+    <li><a href="#weekend">The Evening</a></li>
     <li><a href="#concierge">Concierge</a></li>
     <li><a href="#date">The Date</a></li>
+    <li><a href="#gifts">Gifts</a></li>
   </ul>
   <a class="btn" href="#rsvp">Take Your Seat</a>
   <button class="menu-btn" id="menuBtn" aria-controls="sheet" aria-expanded="false">Menu</button>
@@ -608,9 +618,10 @@ footer .base .privacy:hover,footer .base .privacy:focus-visible{color:var(--ink)
 <div class="sheet-menu" id="sheet" aria-hidden="true">
   <button class="close" id="menuClose">Close</button>
   <a href="#story">Our Story</a>
-    <a href="#weekend">The Evening</a>
+  <a href="#weekend">The Evening</a>
   <a href="#concierge">Concierge</a>
   <a href="#date">The Date</a>
+  <a href="#gifts">Gifts</a>
   <a href="#rsvp">Take Your Seat</a>
   <div class="foot">Robinson · Party of Two</div>
 </div>
@@ -905,12 +916,31 @@ footer .base .privacy:hover,footer .base .privacy:focus-visible{color:var(--ink)
             <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" pathLength="1"/><path d="M32 52l12 12 26-28" pathLength="1"/></svg>
             <h3 class="t" id="doneTitle">Your place at the table is confirmed.</h3>
             <p id="doneSub">Thank you. We are so glad to have you with us.</p>
+            <p class="done-gift">If you would like to bless us as we begin our life together, our honeymoon fund is open.</p>
+            <a class="btn" href="https://www.honeyfund.com/site/robinson-davis-03-06-2027" target="_blank" rel="noopener">Visit our Honeyfund <span class="arrow">&rarr;</span></a>
             <div class="seat-tag" style="justify-content:center;margin-top:14px"><span>Table No. <b>02</b></span><i></i><span id="doneSeat">Reserved</span></div>
             <span class="sign" data-cfg="coupleName">The Robinsons</span>
           </div>
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ================= GIFTS ================= -->
+<section class="gifts" id="gifts">
+  <div class="wrap narrow">
+    <svg class="gift-art rv" viewBox="0 0 120 84" fill="none" stroke="#B85C2C" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="6" y="12" width="108" height="66"/><path d="M6 12l54 38 54-38"/><path d="M6 78l40-30M114 78L74 48" stroke="rgba(184,92,44,.45)"/>
+      <circle cx="60" cy="50" r="11" fill="#F6F0E4"/><circle cx="60" cy="50" r="11"/><path d="M60 55.5c-4.2-3-6.2-5-6.2-7.3a3.1 3.1 0 0 1 6.2-1 3.1 3.1 0 0 1 6.2 1c0 2.3-2 4.3-6.2 7.3z" fill="#B85C2C" stroke="none"/>
+    </svg>
+    <p class="kicker rv">Gifts</p>
+    <h2 class="h2 rv d1">Your presence is our <em>greatest gift.</em></h2>
+    <div class="copy rv d2">
+      <p>Celebrating with you is more than we could ask for. For those who have asked how to bless us as we begin our life together, we have created a honeymoon fund.</p>
+    </div>
+    <a class="btn fill rv d3" href="https://www.honeyfund.com/site/robinson-davis-03-06-2027" target="_blank" rel="noopener" aria-label="Visit our Honeyfund (opens in a new tab)">Visit our Honeyfund <span class="arrow">&rarr;</span></a>
+    <p class="gift-note rv d3">Opens our Honeyfund page in a new tab.</p>
   </div>
 </section>
 
@@ -932,7 +962,7 @@ footer .base .privacy:hover,footer .base .privacy:focus-visible{color:var(--ink)
     <div class="line2">Faith · Love · Commitment</div>
     <div class="line3">Two Hearts. One Story. · <span data-cfg="dateShort">March 6, 2027</span></div>
     <div class="base">
-      <span>Robinson · Party of Two · <a class="privacy" href="privacy.html">Privacy</a></span>
+      <span>Robinson · Party of Two · <a class="privacy" href="https://www.honeyfund.com/site/robinson-davis-03-06-2027" target="_blank" rel="noopener">Honeyfund</a> · <a class="privacy" href="privacy.html">Privacy</a></span>
       <a class="merx" href="https://merxstudios.com" target="_blank" rel="noopener" aria-label="Crafted by Merx Studios"><span>Crafted by Merx Studios</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19"/><path d="M7 17V7l5 6 5-6v10"/></svg></a>
     </div>
   </div>
@@ -994,6 +1024,7 @@ const CONFIG = {
     faq: `<dl class="faq">
         <dt>What time should I arrive?</dt><dd>Doors open at 5:00 PM on Saturday, March 6, 2027. The ceremony and reception are both at the Maceo Elks Lodge, so there is only one place to be.</dd>
         <dt>What should I wear?</dt><dd>Black tie. Tuxedos and floor-length evening gowns.</dd>
+        <dt>Do you have a registry?</dt><dd>Your presence is the greatest gift. For those who have asked, we have a honeymoon fund: <a href="https://www.honeyfund.com/site/robinson-davis-03-06-2027" target="_blank" rel="noopener">visit our Honeyfund</a>.</dd>
         <dt>When do I need to reply?</dt><dd>By January 31, 2027, using the reply form on this page. One reply per household is perfect.</dd>
         <dt>Where should I stay?</dt><dd>The couple recommends the Marriott Jacksonville Downtown, 245 Water St, a short drive from the lodge.</dd>
         <dt>What if my plans change?</dt><dd>Simply send a new reply through the form, or write to <a href="mailto:robinsonpartyofii@gmail.com">robinsonpartyofii@gmail.com</a>.</dd>
